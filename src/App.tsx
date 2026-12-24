@@ -5,6 +5,7 @@
 
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { MotionConfig } from 'motion/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { LanguageProvider } from './context/LanguageContext';
 import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
@@ -35,6 +36,7 @@ export default function App() {
           </Routes>
         </BrowserRouter>
       </LanguageProvider>
+      <SpeedInsights />
     </MotionConfig>
   );
 }
