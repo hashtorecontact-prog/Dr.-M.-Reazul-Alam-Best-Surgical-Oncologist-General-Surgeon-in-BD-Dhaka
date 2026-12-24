@@ -1,0 +1,8 @@
+{
+  "name": "Remix Dr. M. Reazul Alam — Best Surgical Oncologist \u0026 General Surgeon in BD Dhaka",
+  "description": "Official medical practice website for Dr. M. Reazul Alam, Senior Consultant (Surgery), Surgical Oncologist and General Surgeon at NICRH, Dhaka, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
